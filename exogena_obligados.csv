@@ -1,0 +1,56 @@
+ANIO;CLAVE;TOPE;UNIDAD;MEDIDO;NORMA
+2019;RES;0;;;Resolucion DIAN 011004 del 29 de octubre de 2018, art. 1
+2019;PN_ING;500000000;PESOS;AG-2;lit. d)
+2019;PN_CAPNL;100000000;PESOS;AG;lit. d)
+2019;PJ_ING;100000000;PESOS;AG-2;lit. e)
+2019;RET;0;;AG;lit. f)
+2019;COLAB;0;;AG;lit. g)
+2020;RES;0;;;Resolucion DIAN 000070 del 28 de octubre de 2019, art. 1 (par. 5 adicionado por la Res. 000023 de 2021)
+2020;PN_ING;500000000;PESOS;AG|AG-1;lit. d)
+2020;PN_CAPNL;100000000;PESOS;AG;lit. d)
+2020;RST_ING;500000000;PESOS;AG|AG-1;par. 5
+2020;PJ_ING;100000000;PESOS;AG|AG-1;lit. e)
+2020;RET;0;;AG;lit. f)
+2020;COLAB;0;;AG;lit. h)
+2021;RES;0;;;Resolucion DIAN 000098 del 28 de octubre de 2020, art. 1
+2021;PN_ING;500000000;PESOS;AG|AG-1;lit. d)
+2021;PN_CAPNL;100000000;PESOS;AG;lit. d)
+2021;RST_ING;500000000;PESOS;AG|AG-1;par. 5
+2021;PJ_ING;100000000;PESOS;AG|AG-1;lit. e)
+2021;RET;0;;AG;lit. f)
+2021;COLAB;0;;AG;lit. h)
+2022;RES;0;;;Resolucion DIAN 000124 del 28 de octubre de 2021, art. 1
+2022;PN_ING;500000000;PESOS;AG|AG-1;lit. d) inc. 1
+2022;PN_CAPNL;100000000;PESOS;AG;lit. d) inc. 1
+2022;RST_ING;500000000;PESOS;AG|AG-1;lit. d) inc. 2
+2022;PJ_ING;100000000;PESOS;AG|AG-1;lit. e)
+2022;RET;0;;AG;lit. f)
+2022;COLAB;0;;AG;lit. h)
+2023;RES;0;;;Resolucion DIAN 001255 del 26 de octubre de 2022, art. 1
+2023;PN_ING;500000000;PESOS;AG|AG-1;lit. d) inc. 1
+2023;PN_CAPNL;100000000;PESOS;AG;lit. d) inc. 1
+2023;RST_ING;500000000;PESOS;AG|AG-1;lit. d) inc. 2
+2023;PJ_ING;100000000;PESOS;AG|AG-1;lit. e)
+2023;RET;0;;AG;lit. f)
+2023;COLAB;0;;AG;lit. h)
+2024;RES;0;;;Resolucion DIAN 000162 del 31 de octubre de 2023, art. 1 (modificada por la Res. 000188 de 2024)
+2024;PN_ING;11800;UVT;AG|AG-1;num. 4 inc. 1
+2024;PN_CAPNL;2400;UVT;AG;num. 4 inc. 1
+2024;RST_ING;11800;UVT;AG|AG-1;num. 4 inc. 2
+2024;PJ_ING;2400;UVT;AG|AG-1;num. 5
+2024;RET;0;;AG;num. 6
+2024;COLAB;0;;AG;num. 8
+2025;RES;0;;;Resolucion DIAN 000227 del 23 de septiembre de 2025, art. 1.3.1.1 (modificada por la Res. 000233 de 2025)
+2025;PN_ING;11800;UVT;AG|AG-1;num. 4 inc. 1
+2025;PN_CAPNL;2400;UVT;AG;num. 4 inc. 1
+2025;RST_ING;11800;UVT;AG|AG-1;num. 4 inc. 2
+2025;PJ_ING;2400;UVT;AG|AG-1;num. 5
+2025;RET;0;;AG;num. 6
+2025;COLAB;0;;AG;num. 8
+2026;RES;0;;;Resolucion DIAN 000227 del 23 de septiembre de 2025, art. 1.3.1.1 (modificada por la Res. 000233 de 2025)
+2026;PN_ING;11800;UVT;AG|AG-1;num. 4 inc. 1
+2026;PN_CAPNL;2400;UVT;AG;num. 4 inc. 1
+2026;RST_ING;11800;UVT;AG|AG-1;num. 4 inc. 2
+2026;PJ_ING;2400;UVT;AG|AG-1;num. 5
+2026;RET;0;;AG;num. 6
+2026;COLAB;0;;AG;num. 8

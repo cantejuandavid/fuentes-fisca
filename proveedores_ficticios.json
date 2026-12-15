@@ -28,6 +28,13 @@
     "Estado": ""
   },
   {
+    "NIT": "901595843",
+    "Razon_Social": "LOGISTICA & SUMINISTROS NAVARRO SAS ZOMAC",
+    "Resolucion": "2026034060000019",
+    "Fecha": "7/09/2026",
+    "Estado": ""
+  },
+  {
     "NIT": "801004345",
     "Razon_Social": "COOPERATIVA DE TRABAJO ASOCIADO SERVICIOS DEL QUINDIO COOSER",
     "Resolucion": "12412015000047",
@@ -4503,7 +4510,7 @@
   {
     "NIT": "1113635956",
     "Razon_Social": "REYES DIANA MARCELA",
-    "Resolucion": "'2026005060000079",
+    "Resolucion": "2026005060000079",
     "Fecha": "15/04/2026",
     "Estado": ""
   },
@@ -4615,8 +4622,15 @@
   {
     "NIT": "901673314",
     "Razon_Social": "SERVICIOS INDUSTRIALES Y CONSULTORIAS CONEXAS S.A.S",
-    "Resolucion": "'2026006060000119",
+    "Resolucion": "2026006060000119",
     "Fecha": "18/06/2026",
+    "Estado": ""
+  },
+  {
+    "NIT": "901673317",
+    "Razon_Social": "CONSULTORIAS CONEXAS Y LOGISTICA A TODO COSTO S.A.S",
+    "Resolucion": "2026006060000212",
+    "Fecha": "26/08/2026",
     "Estado": ""
   },
   {
@@ -4729,6 +4743,13 @@
     "Razon_Social": "SUPER COMERCIAL S.A.S",
     "Resolucion": "2026007060000042",
     "Fecha": "10/06/2026",
+    "Estado": ""
+  },
+  {
+    "NIT": "901446864",
+    "Razon_Social": "CARBONES ZEGEN SAS",
+    "Resolucion": "202582350100000776",
+    "Fecha": "25/08/2026",
     "Estado": ""
   },
   {

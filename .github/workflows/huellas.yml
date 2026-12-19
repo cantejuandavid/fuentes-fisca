@@ -1,0 +1,39 @@
+name: Huellas de las listas
+
+# FiscaHUB (b2863): fuentes_huellas.txt tiene que describir lo que hay EN main. El gancho local y el workflow de las
+# listas lo escriben antes de su commit, pero un "git pull --rebase" posterior puede traer otro cambio de datos que no
+# conto. Este workflow lo recalcula sobre el arbol publicado despues de cada push que toque datos, y lo commitea solo
+# si difiere. (Un push hecho con el GITHUB_TOKEN no vuelve a disparar workflows: no hay bucle.)
+on:
+  push:
+    branches: [main]
+    paths: ["**.csv", "**.json"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: huellas
+  cancel-in-progress: false
+
+jobs:
+  huellas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Recalcular y commitear si cambio
+        run: |
+          git config user.name  "cantejuandavid"
+          git config user.email "cantejuandavid@users.noreply.github.com"
+          sh huellas.sh HEAD
+          if git diff --staged --quiet; then
+            echo "Huellas al dia."
+          else
+            git commit -m "Huellas de las listas ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin main
+            git push
+          fi
